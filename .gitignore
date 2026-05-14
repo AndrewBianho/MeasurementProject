@@ -5,3 +5,4 @@ data/segmentation
 *.pth
 __pycache__/
 .DS_Store
+box_images/
